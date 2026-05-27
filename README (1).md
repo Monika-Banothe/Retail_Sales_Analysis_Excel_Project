@@ -48,7 +48,7 @@ Turn raw transactional sales data into actionable business insights using only E
 
 ## How to Use
 1. Download `Retail_Sales_Analysis_Project.xlsx`
-2. Open in Microsoft Excel (2016+) or LibreOffice Calc
+2. Open in Microsoft Excel (2016+)
 3. Start at the **README** sheet → explore the **Dashboard** → drill into analysis sheets
 4. All formulas are live — edit `Raw_Data` to see analyses update automatically
 
@@ -59,10 +59,4 @@ Turn raw transactional sales data into actionable business insights using only E
 
 ## Tech Stack
 - Microsoft Excel / LibreOffice Calc
-- Synthetic dataset generated with Python (`openpyxl`)
-
-## License
-MIT — free to use for learning, portfolios, and teaching.
-
----
-*Built as a portfolio-ready end-to-end Excel data analyst project.*
+- Synthetic dataset generated with Python
